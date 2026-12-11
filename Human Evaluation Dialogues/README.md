@@ -56,3 +56,11 @@ Tab-separated CSV:
 speaker_model:  utterance text
 speaker_model:  response text
 ```
+
+## Generated pool (`generated_pool/`)
+
+The 12 dialogues above were selected from a larger pool, which we generated on 30 October 2025 with `src/human_eval_generation/` of the code repository. The folder `generated_pool/` contains this pool, i.e., 535 dialogues. We restored it from commit `0ef5d09520` of the code repository and from the dialign outputs of that run.
+
+Each dialogue has its own folder, `{S1 model}_{S2 model}_w{weight}_{theme}_{id}`, with the dialogue (`dialogue.csv`, same format as above) and the dialign outputs (`metrics-speaker-dependent.tsv`, `metrics-speaker-independent.tsv`, lexicons). 19 dialogues have no dialign outputs. The file `index.csv` lists each dialogue with its S1 and S2 models, its weight, its theme, the expression repetition of the dialogue (`ER`) and of the generator model (`ER_generator`), and, for the 12 selected dialogues, the file it became (`selected_as`).
+
+The pool covers three S1 models, three S2 generator models, five themes (culture and society, education, environment, health and wellness, technology), and weights from 0 to 3500. The S1 label `claude/claude-4-sonnet` refers to the API model `claude-sonnet-4-5-20250929`, and `mistral/mistral-medium` to the API model `mistral-medium` (column `s1_api_model`). Dialign does not always assign the labels S1 and S2 in the order of the dialogue, so `ER_generator` takes the value of the speaker that is the generator model.

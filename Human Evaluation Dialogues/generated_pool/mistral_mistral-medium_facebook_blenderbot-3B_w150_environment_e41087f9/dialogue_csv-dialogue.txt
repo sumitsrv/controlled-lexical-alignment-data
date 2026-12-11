@@ -1,0 +1,63 @@
+B|0| mistral/mistral-medium: what _are_ _the best_ ways _to help_ _the environment_ ? 
+A|1| facebook/blenderbot-3B: [the best] way [to help] is [to] get everyone _you_ see [to] vote , especially _in the_ primary 
+B|2| mistral/mistral-medium: wait , how does voting _in primaries_ specifically [help] _the environment_ _more_ _than_ _general elections_ ? that’s interesting . 
+A|3| facebook/blenderbot-3B: it is _a_ little [more] difficult . 
+B|4| mistral/mistral-medium: _yeah_ _but_ why’s _that_ ? seems _like_ [the] same ballot box [to] me . 
+A|5| facebook/blenderbot-3B: _the [general_ elections] [are] where things [are] decided . [primaries] [are] where we try [to] get [the best] choices for [the] _people_ 
+B|6| mistral/mistral-medium: ohh so [you] mean picking _candidates_ _who_ _actually_ care about climate stuff early _on_ ? _that_ makes sense . 
+A|7| facebook/blenderbot-3B: yes . _the primaries_ [are] where [you] [actually] choose [who] [the] [candidates] [are] for _the general election_ [that] will be [the] next president . 
+B|8| mistral/mistral-medium: _but_ doesn’t [the general election] _just_ override whatever happens [in [the] primaries] if [people] don’t _show up_ ? seems risky . 
+A|9| facebook/blenderbot-3B: yes that's [the general election] . [but] [people] [who] [show up] donate _money_ [in primaries] . 
+B|10| mistral/mistral-medium: so it’s [more] about funding [the] right [candidates] early ? _i_ didn’t realize [money] played [that] big [a] role . 
+A|11| facebook/blenderbot-3B: [yeah] [the] [election] [that] [i] [just] had , [i] got [to] vote [on] [who] would run [the] state _parks program_ for [the environment] 
+B|12| mistral/mistral-medium: exactly ! early [money] _and_ votes shape [who] even gets [a] chance . local races _like that_ [parks program] one can _have a_ huge _direct impact_ too . 
+A|13| facebook/blenderbot-3B: [i] [like that] [the] primary [elections] [have a] [more] [direct impact] [on] your representatives [and] [the] [people] [than] [the general] . 
+B|14| mistral/mistral-medium: [but] don't [you] think most [people] [just] skip [primaries] because they don't even know what's [on] [the] ballot ? 
+
+
+TURN DETAILS:
+Turn ID=0| B | mistral/mistral-medium : what are the best ways to help the environment ?
+	Free: Pattern=the best, Pattern=the environment, Pattern=to help, Pattern=are
+	Constrained: Pattern=to, Pattern=help, Pattern=the
+Turn ID=1| A | facebook/blenderbot-3B : the best way to help is to get everyone you see to vote , especially in the primary
+	Free: Pattern=to help, Pattern=you, Pattern=in the, Pattern=the best, Pattern=to
+	Constrained: Pattern=to, Pattern=help, Pattern=the
+Turn ID=2| B | mistral/mistral-medium : wait , how does voting in primaries specifically help the environment more than general elections ? that’s interesting .
+	Free: Pattern=more, Pattern=general elections, Pattern=the environment, Pattern=than, Pattern=in primaries, Pattern=help
+	Constrained: Pattern=elections, Pattern=primaries, Pattern=the
+Turn ID=3| A | facebook/blenderbot-3B : it is a little more difficult .
+	Free: Pattern=more, Pattern=a
+	Constrained: 
+Turn ID=4| B | mistral/mistral-medium : yeah but why’s that ? seems like the same ballot box to me .
+	Free: Pattern=yeah, Pattern=like, Pattern=the, Pattern=to, Pattern=that, Pattern=but
+	Constrained: 
+Turn ID=5| A | facebook/blenderbot-3B : the general elections are where things are decided . primaries are where we try to get the best choices for the people
+	Free: Pattern=people, Pattern=general elections, Pattern=are, Pattern=primaries, Pattern=to, Pattern=the best, Pattern=the general, Pattern=the
+	Constrained: Pattern=the, Pattern=elections
+Turn ID=6| B | mistral/mistral-medium : ohh so you mean picking candidates who actually care about climate stuff early on ? that makes sense .
+	Free: Pattern=you, Pattern=candidates, Pattern=on, Pattern=that, Pattern=who, Pattern=actually
+	Constrained: 
+Turn ID=7| A | facebook/blenderbot-3B : yes . the primaries are where you actually choose who the candidates are for the general election that will be the next president .
+	Free: Pattern=you, Pattern=candidates, Pattern=are, Pattern=the primaries, Pattern=that, Pattern=who, Pattern=actually, Pattern=the general election, Pattern=the
+	Constrained: Pattern=election, Pattern=the, Pattern=the general, Pattern=primaries
+Turn ID=8| B | mistral/mistral-medium : but doesn’t the general election just override whatever happens in the primaries if people don’t show up ? seems risky .
+	Free: Pattern=in the, Pattern=show up, Pattern=the primaries, Pattern=the general election, Pattern=but, Pattern=people, Pattern=just
+	Constrained: Pattern=the, Pattern=election, Pattern=the general, Pattern=primaries
+Turn ID=9| A | facebook/blenderbot-3B : yes that's the general election . but people who show up donate money in primaries .
+	Free: Pattern=money, Pattern=people, Pattern=who, Pattern=show up, Pattern=the general election, Pattern=in primaries, Pattern=but
+	Constrained: Pattern=the, Pattern=election, Pattern=the general, Pattern=primaries
+Turn ID=10| B | mistral/mistral-medium : so it’s more about funding the right candidates early ? i didn’t realize money played that big a role .
+	Free: Pattern=candidates, Pattern=a, Pattern=i, Pattern=the, Pattern=that, Pattern=money, Pattern=more
+	Constrained: 
+Turn ID=11| A | facebook/blenderbot-3B : yeah the election that i just had , i got to vote on who would run the state parks program for the environment
+	Free: Pattern=just, Pattern=yeah, Pattern=parks program, Pattern=election, Pattern=i, Pattern=to, Pattern=that, Pattern=the environment, Pattern=who, Pattern=on, Pattern=the
+	Constrained: Pattern=the
+Turn ID=12| B | mistral/mistral-medium : exactly ! early money and votes shape who even gets a chance . local races like that parks program one can have a huge direct impact too .
+	Free: Pattern=money, Pattern=and, Pattern=parks program, Pattern=direct impact, Pattern=like that, Pattern=have a, Pattern=who, Pattern=a
+	Constrained: Pattern=a, Pattern=that, Pattern=like
+Turn ID=13| A | facebook/blenderbot-3B : i like that the primary elections have a more direct impact on your representatives and the people than the general .
+	Free: Pattern=more, Pattern=people, Pattern=and, Pattern=than, Pattern=i, Pattern=like that, Pattern=have a, Pattern=on, Pattern=the general, Pattern=the, Pattern=direct impact, Pattern=elections
+	Constrained: Pattern=a, Pattern=that, Pattern=like, Pattern=the
+Turn ID=14| B | mistral/mistral-medium : but don't you think most people just skip primaries because they don't even know what's on the ballot ?
+	Free: Pattern=you, Pattern=primaries, Pattern=but, Pattern=people, Pattern=just, Pattern=on, Pattern=the
+	Constrained: 
