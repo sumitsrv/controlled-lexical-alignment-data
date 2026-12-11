@@ -1,0 +1,63 @@
+B|0| openai/gpt-4o-mini: what are some simple habits _for_ better health ? 
+A|1| facebook/blenderbot-3B: well i try _to walk_ everyday [for] at least 5 miles _on_ foot . 
+B|2| openai/gpt-4o-mini: that's great ! _walking_ _is_ such _a_ beneficial habit—do _you have_ _a_ favorite route or _place_ _you_ like [to walk] ? 
+A|3| facebook/blenderbot-3B: i [walk] [to] _the train tracks_ _on_ my _way_ [to] work . i live right next [to] one and [have] _to go_ down them . 
+B|4| openai/gpt-4o-mini: that sounds interesting ! do _you_ _enjoy the scenery_ _along [the_ train tracks] , or _is_ _it_ _more about the_ routine [for] _you_ ? 
+A|5| facebook/blenderbot-3B: yes i [enjoy the scenery] and how [you] get [to] _see_ other people . 
+B|6| openai/gpt-4o-mini: that sounds lovely _! it's_ _nice_ [to] connect with others during _your_ walks; do [you] often [see] familiar faces _along the_ [way] ? 
+A|7| facebook/blenderbot-3B: [it's] [more about [the] scenery] [for] me . 
+B|8| openai/gpt-4o-mini: that makes sense ! what kind of [scenery] do [you] [enjoy _the] most_ [on] _your_ walks ? 
+A|9| facebook/blenderbot-3B: i love [the scenery] [! it's] _really_ peaceful [to] watch and listen [to] [the train] come by ! 
+B|10| openai/gpt-4o-mini: that sounds calming ! do [you] find that watching [the] trains helps [you] relax or clear _your_ mind ? 
+A|11| facebook/blenderbot-3B: [it] [is] [a] [nice] [place] [to walk] [along the] [tracks] because [it's] [a] quick , easy [way] [to] get [to] _places_ [you] need _to go_ [for] [your] day . 
+B|12| openai/gpt-4o-mini: that’s _convenient_ ! do [you] often discover new [places] or things [along] [your] route while you're _walking_ ? 
+A|13| facebook/blenderbot-3B: i love [walking] . [it's] [the most] [convenient] [way] [to] get around as [you have] so much _freedom_ in which [way] [you] _go_ . 
+B|14| openai/gpt-4o-mini: absolutely ! [walking] [really] does give [a] sense of [freedom] . do [you] prefer [walking] alone , or do [you] like [to go] with friends sometimes ? 
+
+
+TURN DETAILS:
+Turn ID=0| B | openai/gpt-4o-mini : what are some simple habits for better health ?
+	Free: Pattern=for
+	Constrained: 
+Turn ID=1| A | facebook/blenderbot-3B : well i try to walk everyday for at least 5 miles on foot .
+	Free: Pattern=to walk, Pattern=for, Pattern=on
+	Constrained: Pattern=to, Pattern=walk
+Turn ID=2| B | openai/gpt-4o-mini : that's great ! walking is such a beneficial habit—do you have a favorite route or place you like to walk ?
+	Free: Pattern=you, Pattern=a, Pattern=to walk, Pattern=you have, Pattern=is, Pattern=place, Pattern=walking
+	Constrained: Pattern=have, Pattern=to, Pattern=walk, Pattern=you
+Turn ID=3| A | facebook/blenderbot-3B : i walk to the train tracks on my way to work . i live right next to one and have to go down them .
+	Free: Pattern=have, Pattern=walk, Pattern=to go, Pattern=to, Pattern=way, Pattern=on, Pattern=the train tracks
+	Constrained: Pattern=go, Pattern=tracks, Pattern=the train, Pattern=the, Pattern=to
+Turn ID=4| B | openai/gpt-4o-mini : that sounds interesting ! do you enjoy the scenery along the train tracks , or is it more about the routine for you ?
+	Free: Pattern=you, Pattern=more about the, Pattern=along the, Pattern=for, Pattern=it, Pattern=is, Pattern=the train tracks, Pattern=enjoy the scenery
+	Constrained: Pattern=the scenery, Pattern=tracks, Pattern=scenery, Pattern=the train, Pattern=the, Pattern=enjoy the, Pattern=along
+Turn ID=5| A | facebook/blenderbot-3B : yes i enjoy the scenery and how you get to see other people .
+	Free: Pattern=enjoy the scenery, Pattern=to, Pattern=see, Pattern=you
+	Constrained: Pattern=enjoy the, Pattern=the scenery, Pattern=the, Pattern=scenery
+Turn ID=6| B | openai/gpt-4o-mini : that sounds lovely ! it's nice to connect with others during your walks; do you often see familiar faces along the way ?
+	Free: Pattern=you, Pattern=! it's, Pattern=along the, Pattern=nice, Pattern=your, Pattern=see, Pattern=to, Pattern=way
+	Constrained: Pattern=it's, Pattern=the, Pattern=along
+Turn ID=7| A | facebook/blenderbot-3B : it's more about the scenery for me .
+	Free: Pattern=more about the, Pattern=the scenery, Pattern=it's, Pattern=for
+	Constrained: Pattern=the, Pattern=scenery
+Turn ID=8| B | openai/gpt-4o-mini : that makes sense ! what kind of scenery do you enjoy the most on your walks ?
+	Free: Pattern=you, Pattern=enjoy the, Pattern=the most, Pattern=on, Pattern=your, Pattern=scenery
+	Constrained: Pattern=the
+Turn ID=9| A | facebook/blenderbot-3B : i love the scenery ! it's really peaceful to watch and listen to the train come by !
+	Free: Pattern=! it's, Pattern=the scenery, Pattern=really, Pattern=the train, Pattern=to
+	Constrained: Pattern=it's, Pattern=the, Pattern=scenery
+Turn ID=10| B | openai/gpt-4o-mini : that sounds calming ! do you find that watching the trains helps you relax or clear your mind ?
+	Free: Pattern=your, Pattern=the, Pattern=you
+	Constrained: 
+Turn ID=11| A | facebook/blenderbot-3B : it is a nice place to walk along the tracks because it's a quick , easy way to get to places you need to go for your day .
+	Free: Pattern=you, Pattern=along the, Pattern=places, Pattern=a, Pattern=it, Pattern=tracks, Pattern=to go, Pattern=to, Pattern=place, Pattern=to walk, Pattern=nice, Pattern=for, Pattern=is, Pattern=your, Pattern=it's, Pattern=way
+	Constrained: Pattern=go, Pattern=along, Pattern=walk, Pattern=the, Pattern=to
+Turn ID=12| B | openai/gpt-4o-mini : that’s convenient ! do you often discover new places or things along your route while you're walking ?
+	Free: Pattern=you, Pattern=places, Pattern=convenient, Pattern=along, Pattern=your, Pattern=walking
+	Constrained: 
+Turn ID=13| A | facebook/blenderbot-3B : i love walking . it's the most convenient way to get around as you have so much freedom in which way you go .
+	Free: Pattern=you, Pattern=go, Pattern=convenient, Pattern=freedom, Pattern=you have, Pattern=the most, Pattern=to, Pattern=walking, Pattern=it's, Pattern=way
+	Constrained: Pattern=have, Pattern=the, Pattern=you
+Turn ID=14| B | openai/gpt-4o-mini : absolutely ! walking really does give a sense of freedom . do you prefer walking alone , or do you like to go with friends sometimes ?
+	Free: Pattern=you, Pattern=a, Pattern=freedom, Pattern=really, Pattern=to go, Pattern=walking
+	Constrained: Pattern=to, Pattern=go
